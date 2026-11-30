@@ -39,8 +39,8 @@ const ratio = video.width / video.height;
     aspect-ratio: var(--aspect);
     border-radius: 22px;
     overflow: hidden;
-    border: 1px solid rgb(239 236 230 / 0.2);
-    box-shadow: 0 24px 48px rgb(0 0 0 / 0.28);
+    border: 1px solid var(--line);
+    box-shadow: 0 24px 48px rgb(58 50 43 / 0.18);
     background: var(--dark);
   }
   video {
@@ -52,8 +52,8 @@ const ratio = video.width / video.height;
     position: absolute;
     top: 16px;
     left: 16px;
-    background: var(--paper);
-    color: var(--deep);
+    background: var(--deep);
+    color: var(--paper);
     pointer-events: none;
   }
   .meta {
@@ -74,7 +74,7 @@ const ratio = video.width / video.height;
     font-size: 15px;
     line-height: 1.45;
     font-weight: 500;
-    color: var(--cream);
+    color: var(--body);
   }
   @media (max-width: 720px) {
     .item {

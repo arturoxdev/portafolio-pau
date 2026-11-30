@@ -7,6 +7,11 @@ import veo from '../assets/tools/veo.svg';
 import flow from '../assets/tools/flow.png';
 import suno from '../assets/tools/suno.png';
 import elevenlabs from '../assets/tools/elevenlabs.svg';
+import capcut from '../assets/tools/capcut.png';
+import kling from '../assets/tools/kling.svg';
+import chatgpt from '../assets/tools/chatgpt.svg';
+import claude from '../assets/tools/claude.svg';
+import gemini from '../assets/tools/gemini.svg';
 
 // Datos de contacto. Rellena `instagram` (sin @); los campos vacíos ocultan su botón.
 export const site = {
@@ -19,9 +24,9 @@ export const site = {
   phone: '+525559437339',
   phoneDisplay: '+52 55 5943 7339',
   whatsappMessage: 'Hola Paulina, vi tu portafolio y me gustaría platicar sobre un proyecto.',
-  role: 'Diseñadora digital · IA generativa',
+  role: 'Diseñadora de marketing inmobiliario · IA generativa',
   bio: [
-    'Diseñadora de marketing con IA. Convierto renders y fotos en piezas para campaña (virtual staging, timelapses y reels) para marcas como Luxury Habitat Real Estate.',
+    'Diseñadora de marketing inmobiliario con 2 años de experiencia creando contenido audiovisual y piezas de campaña (virtual staging, videos timelapse y reels) para marcas enfocadas en Real Estate como Luxury Habitat Real Estate.',
   ],
   // Herramientas que aparecen debajo de la bio; `use` es la nota pequeña junto al nombre y `url` el sitio oficial.
   tools: [
@@ -34,6 +39,11 @@ export const site = {
     { name: 'Flow', icon: flow, use: 'video IA', url: 'https://labs.google/flow/about' },
     { name: 'Suno', icon: suno, use: 'música', url: 'https://suno.com/' },
     { name: 'ElevenLabs', icon: elevenlabs, use: 'voz', url: 'https://elevenlabs.io/' },
+    { name: 'CapCut', icon: capcut, use: 'edición', url: 'https://www.capcut.com/' },
+    { name: 'Kling', icon: kling, use: 'video IA', url: 'https://klingai.com/' },
+    { name: 'ChatGPT', icon: chatgpt, use: 'IA', url: 'https://chatgpt.com/' },
+    { name: 'Claude', icon: claude, use: 'IA', url: 'https://claude.ai/' },
+    { name: 'Gemini', icon: gemini, use: 'IA', url: 'https://gemini.google.com/' },
   ],
 };
 

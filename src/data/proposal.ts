@@ -26,9 +26,8 @@ export interface ProposalCarousel {
   height: number;
 }
 
-// Videos de ejemplo para la propuesta a Mazul. Agrega más objetos a la lista y aparecen en la sección.
+// Piezas de ejemplo para la sección de propuestas. Agrega más objetos a la lista y aparecen en la sección.
 export const proposal = {
-  client: 'Mazul',
   intro:
     'Propongo piezas para cada canal: horizontales para YouTube y web, verticales para Reels y carruseles animados para Instagram. Virtual staging, time lapses y recorridos con ritmo que cierran con la marca.',
   videos: [

@@ -110,16 +110,17 @@ const total = carousel.slides.length;
     place-items: center;
     padding: 0;
     border-radius: 50%;
-    border: 1px solid rgb(239 236 230 / 0.35);
+    border: 1px solid var(--line);
     background: transparent;
-    color: var(--paper);
+    color: var(--deep);
     font: 400 20px/1 var(--sans);
     cursor: pointer;
     transition: background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
   }
   .arrow:hover:not(:disabled) {
-    background: var(--paper);
-    color: var(--deep);
+    background: var(--deep);
+    border-color: var(--deep);
+    color: var(--paper);
   }
   .arrow:disabled {
     opacity: 0.3;
@@ -133,8 +134,8 @@ const total = carousel.slides.length;
     padding: 0 4px;
   }
   .format {
-    background: var(--paper);
-    color: var(--deep);
+    background: var(--deep);
+    color: var(--paper);
     margin-bottom: 4px;
   }
   h3 {
@@ -149,7 +150,7 @@ const total = carousel.slides.length;
     font-size: 15px;
     line-height: 1.45;
     font-weight: 500;
-    color: var(--cream);
+    color: var(--body);
   }
   /* Fila que se recorre hacia la derecha y sale hasta el borde de la pantalla. */
   .slides {
@@ -172,14 +173,14 @@ const total = carousel.slides.length;
     scroll-snap-align: start;
     border-radius: 22px;
     overflow: hidden;
-    border: 1px solid rgb(239 236 230 / 0.2);
-    box-shadow: 0 18px 36px rgb(0 0 0 / 0.25);
+    border: 1px solid var(--line);
+    box-shadow: 0 18px 36px rgb(58 50 43 / 0.16);
     background: var(--dark);
     transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
   }
   .slide:hover {
     transform: translateY(-6px);
-    box-shadow: 0 28px 48px rgb(0 0 0 / 0.35);
+    box-shadow: 0 28px 48px rgb(58 50 43 / 0.26);
   }
   video {
     width: 100%;
